@@ -9,7 +9,7 @@ Passionate about building real-world solutions through data and technology
 
 ## 👩‍💻 About Me
 
-- 🌱 Exploring Data Science, Machine Learning, and AI
+- 🌱 Exploring Data Science, Machine Learning, Full Stack Development and AI
 - 💡 Interested in solving real-world problems through technology
 - 🚀 Building practical projects and continuously learning
 - 🤝 Open to internships and collaborative opportunities
